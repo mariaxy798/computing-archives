@@ -1,0 +1,30 @@
+/* 两位玩家共用对话、场景和进度。 */
+:root[data-student="boy"] .char.me{
+ background-image:var(--studentBoy);background-size:contain;background-position:center top;
+}
+.pickPrompt{display:flex;align-items:center;justify-content:center;gap:12px;color:#efd6a5;font:13px/1.5 var(--sans);letter-spacing:.13em;margin:0 0 9px}
+.pickPrompt:before,.pickPrompt:after{content:'';width:39px;height:1px;background:#e5c48661}
+.roster{display:flex;gap:8px;justify-content:center;width:91%;margin:0 auto 22px}
+.roster button.studentPick{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:5px 7px;border:1px solid #d6c8a477;border-radius:4px;color:#f2e5ce;background:#1121284d;min-width:0;line-height:1.3}
+.face{display:block;background-repeat:no-repeat;background-color:#ddbf93}
+.roster .face{width:36px;aspect-ratio:1;border-radius:50%;border:1px solid #b3996c}
+.roster [data-student=girl] .face{background-image:var(--duo);background-size:360% auto;background-position:93.5% 10%}
+.roster [data-student=boy] .face{background-image:var(--studentBoy);background-size:174% auto;background-position:45% 9%}
+.studentPick .studentCheck{font-size:13px;visibility:hidden}
+.studentPick[aria-pressed=true] .studentCheck{visibility:visible}
+.roster .studentPick[aria-pressed=true],.roster .studentPick:hover:not(:disabled){background:#f7cc7024;color:#fce1ab;border-color:#ebcb8d}
+.roster .studentPick[aria-pressed=true] .face{border-color:#f7d497}
+.roster .studentPick:focus-visible{outline-color:#fff}
+.portraits{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:540px;margin:0 auto}
+.portraits .studentPick{position:relative;padding:6px 6px 12px;color:#203f39;background:#fff7e5;border:1px solid #cab689}
+.portraits .face{width:100%;aspect-ratio:3/4;background-color:#e1c89d;margin-bottom:10px;background-blend-mode:normal}
+.portraits [data-student=girl] .face{background-image:var(--duo),linear-gradient(45deg,#a48861,#f2e3c5);background-size:200% 100%,cover;background-position:right top}
+.portraits [data-student=boy] .face{background-image:var(--studentBoy),linear-gradient(45deg,#a48861,#f2e3c5);background-size:contain,cover;background-position:center top}
+.portraits .studentPick:hover:not(:disabled),.portraits .studentPick[aria-pressed=true]{background:#204b45;color:#f6e2bb;border-color:#204b45}
+.portraits .studentCheck{position:absolute;bottom:13px;right:13px}
+.wardrobe p{font:14px/1.5 var(--sans);text-align:center;margin-top:18px}
+.jacket p{margin:12px 0 16px}.jacket{padding-block:32px 23px}.jacket h1{margin-block:11px}
+@media(max-height:750px) and (min-width:781px){.jacket{padding:20px 15px 14px}.roster{margin-bottom:12px}.jacket p{margin-block:6px 10px}.jacket h1{margin-block:4px}.jacket .quiet{margin-top:2px}.roster .face{width:32px}.pickPrompt{margin-bottom:5px}.startfoot{bottom:8px}.jacket button.primary{padding-block:10px}}
+@media(min-width:781px) and (max-width:970px){.roster{width:100%}.roster .studentPick{gap:4px!important;padding-inline:3px!important}.roster .face{width:31px}}
+@media(max-width:780px){.jacket{padding:20px 12px 12px}.jacket h1{margin:6px 0}.jacket p{margin:6px 0 11px;font-size:14px;line-height:1.58}.pickPrompt{margin-bottom:5px;font-size:12px}.roster{max-width:290px;margin-bottom:12px}.roster .face{width:30px}.roster button.studentPick{padding:4px 6px}.jacket .quiet{margin-top:4px}.play header .links{gap:10px}.play header .links button{font-size:12px}}
+@media(max-width:500px){.play .novel.start .char{bottom:clamp(258px,38svh,347px);height:min(46svh,99vw)}.novel.start{padding-top:max(305px,57svh - 122px)}.play .start .alan{left:-15%}.play .start .me{right:-15%}.play header .links{gap:clamp(7px,3vw,16px)}.play .start .jacket .flourish{display:none}.play .novel.start{min-height:max(674px,100svh)}.jacket h1{font-size:25px;line-height:1.35}.portraits{gap:8px}.portraits .studentCheck{right:10px}.wardrobe p{font-size:13px}}

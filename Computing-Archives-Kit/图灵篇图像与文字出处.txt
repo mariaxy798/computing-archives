@@ -1,0 +1,16 @@
+图像
+01、02、06 为 AI 生成的剑桥情境插画，河畔、书桌和阅览室为场景想象。
+07 为 AI 创作的人物立绘，左侧青年图灵参考课程提供的照片。右侧是虚构的学生角色。
+03 图灵青年时期肖像源自《计算机科学基础》Chap11-TC-2026 第 12 页。照片实际拍摄日期未核实。
+04 希尔伯特肖像源自同一课件第 8 页。
+05 图灵论文原刊第 253 页第 9 节短节选，叙述如何依靠一张纸条继续工作。
+肖像和论文节选用于课堂说明。公开发布前请另行确认第三方素材的使用许可。
+
+课程及史料
+《计算机科学概论》第 11 版，第 12 章 §12.2–12.4；Chap11 课件第 8–43 页；作业 09。
+A. M. Turing, On Computable Numbers, with an Application to the Entscheidungsproblem
+https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf#page=24
+Computerphile, Turing & The Halting Problem
+https://www.youtube.com/watch?v=macM_MtS_w4
+参考的是 https://glasp.co/youtube/macM_MtS_w4 公开的开头字幕片段和摘要，未完整播放视频。
+人物对话、签名簿、筹码、加一交班等为教学创作。停机证明采用现代教材讲法。
